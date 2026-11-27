@@ -21,8 +21,9 @@ WG.CommonMenu.configs.realm = {
   ],
   nav_bar: [
     { type: "link", title: "Главная", href: "/ru/", active: true },
-    { type: "link", title: "Магазин", href: "../../resources/wargaming.net/shop/wotb/offers/index", accent: true, icon: "store", target: "_blank" },
+    { type: "link", title: "Магазин", href: "../../resources/wargaming.net/shop/wotb/offers/index.html", accent: true, icon: "store", target: "_blank" },
     { type: "link", title: "Лента", href: "/ru/news/" },
+    { type: "link", title: "Дорожная карта", href: "/ru/news/roadmap/index.html" },
     /*{ type: "dropdown", title: "Зал славы", children: [
       { title: "Рейтинг", href: "/ru/leaderboard/" },
       { title: "Кланы", href: "/ru/clans-leaderboard/" }
