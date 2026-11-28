@@ -257,8 +257,7 @@ WG.CommonMenu.configs.games = [
     tab_name: "project_tab_wotb",
     tablet_keyart: "/media/public/img/lQum4BY2RaevXywNCIinlg.jpg",
     platforms: {
-      windows: "Windows",
-      android: "Android"
+      windows: "Windows"
     },
     logo: "/media/public/img/yv3mgkbvSU2cyr-hoYm-RA.svg",
     name: "wotb",
