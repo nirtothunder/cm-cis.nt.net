@@ -15,7 +15,7 @@ WG.CommonMenu.configs.realm = {
       { title: "Кланы", href: "/ru/clans-leaderboard/" }
     ]},
     { type: "link", title: "Турниры", href: "/ru/tournaments/" },
-    { type: "link", title: "Дорожная карта", href: "/ru/news/roadmap/index.html" }
+    { type: "link", title: "Дорожная карта", href: "ru/news/roadmap/index.html" }
   ],
 
   news: {
