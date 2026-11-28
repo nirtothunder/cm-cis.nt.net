@@ -24,11 +24,11 @@ WG.CommonMenu.configs.realm = {
     { type: "link", title: "Магазин", href: "../../resources/wargaming.net/shop/wotb/offers/index.html", accent: true, icon: "store", target: "_blank" },
     { type: "link", title: "Лента", href: "/ru/news/" },
     { type: "link", title: "Дорожная карта", href: "/ru/news/roadmap/index.html" },
-    /*{ type: "dropdown", title: "Зал славы", children: [
+    { type: "dropdown", title: "Зал славы", children: [
       { title: "Рейтинг", href: "/ru/leaderboard/" },
       { title: "Кланы", href: "/ru/clans-leaderboard/" }
-    ]}*/
-    //{ type: "link", title: "Турниры", href: "/ru/tournaments/" }
+    ]}
+    { type: "link", title: "Турниры", href: "/ru/tournaments/" }
   ],
   leaderboard_wotg_url: "http://wotgenerals.eu/leaderboard/",
   name: "eu",
