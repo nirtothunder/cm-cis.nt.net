@@ -1,5 +1,6 @@
 WG.CommonMenu.configs.games = [
-  {
+
+  /* {
     color: "f25322",
     tab_name: "project_tab_wot",
     tablet_keyart: "/media/public/img/CE94zYI_SySs-CqUIut6_g.jpg",
@@ -213,45 +214,7 @@ WG.CommonMenu.configs.games = [
     ],
     icon: "/media/public/img/Ns3dP-qrSKmOStHd93fLdQ.svg",
     mobile_keyart: "/media/public/img/1IRV1B0JR2KfWkpb54iyWQ.jpg"
-  },
-  {
-    color: "1e5aff",
-    tab_name: "project_tab_wowsl",
-    tablet_keyart: "/media/public/img/s4Ui6_gZQci6FXh5HiiNvQ.jpg",
-    platforms: {
-      "xbox-one": "Xbox One",
-      "xbox-series-x": "Xbox Series X",
-      ios: "iOS",
-      android: "Android",
-      ps4: "",
-      ps5: ""
-    },
-    logo: "/media/public/img/7dLi9GiZQ0OmAL3UL9GD6Q.svg",
-    name: "wowsl",
-    desktop_keyart: "/media/public/img/sWJM_IPhRv2r--rTNX1saA.jpg",
-    url: "https://wowslegends.com/",
-    icon_svg_body: `<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" width="50.50" height="56" viewBox="0 0 1640.42 1819.21"><defs><style>.cls-1{fill:#fff;fill-rule:evenodd;}</style></defs><path class="cls-1" d="M1230.3,410.1H410.1v830.83L820.21,1410.1l410.1-169.17Zm-69.2,784.62-340.89,140.4-340.89-140.4V479.32H1161.1Z"/><polygon class="cls-1" points="1091.86 1148.35 1091.86 857.98 956.93 913.65 956.93 1057.95 887.7 1086.51 887.7 853.03 922.29 853.03 1022.63 811.65 1022.63 718.09 887.7 718.09 887.7 683.46 953.42 642.16 953.42 548.55 687 548.55 687 642.08 752.77 683.46 752.77 718.09 617.83 718.09 617.83 811.7 718.17 853.03 752.77 853.03 752.77 1086.51 683.49 1057.95 683.49 913.65 548.56 857.97 548.56 1148.37 820.21 1260.35 1091.86 1148.35"/></svg>`,
-    desc_title: "project_tab_wowsl",
-    desc_text: "project_desc_ wowsl",
-    extra_links: [
-      {
-        url: "https://wowslegends.com/",
-        notifying_started: 1554377519.0,
-        id: 320,
-        title_text: "link_title_game_website",
-        notifying_hash: 5956910727
-      },
-      {
-        url: "https://lg.wowslegends.com/support/",
-        notifying_started: 1554377519.0,
-        id: 321,
-        title_text: "link_title_support",
-        notifying_hash: 5848793251
-      }
-    ],
-    icon: "/media/public/img/u_St8-yiSzOB9DOI41YQHg.svg",
-    mobile_keyart: "/media/public/img/ILVPOmXPSPmJ5mS7U9gLuA.jpg"
-  },
+  } */
   {
     color: "f49511",
     tab_name: "project_tab_wotb",
@@ -298,6 +261,7 @@ WG.CommonMenu.configs.games = [
     icon: "/media/public/img/vJj1XD9ETZeSEh-TI7T5Cw.svg",
     mobile_keyart: "/media/public/img/Gg3LzrtNRpuJvvWu9Yx7Vw.jpg"
   },
+  /*
   {
     color: "00a2e3",
     tab_name: "project_tab_wowp",
@@ -441,5 +405,5 @@ WG.CommonMenu.configs.games = [
     ],
     icon: "/media/public/img/lqmR34w4S5eh3tMvDyNuPg.svg",
     mobile_keyart: "/media/public/img/bzYffSFpSmSRYXe5rTPV2A.jpg"
-  }
+  }*/
 ];
